@@ -1,0 +1,112 @@
+{
+ "dataset": "California traffic camera locations",
+ "city": "santa-monica",
+ "city_name": "Santa Monica",
+ "data_as_of": "2026-12-17",
+ "status_as_of": "2026-12-17",
+ "license": "CC BY 4.0 (compilation); see SOURCES.md for each source",
+ "page": "https://limitkeeper.com/santa-monica/",
+ "excluded_rows": 0,
+ "rows": [
+  {
+   "location_ids": [
+    "bbb-3"
+   ],
+   "city": "Santa Monica",
+   "camera_type": "Bus-lane camera",
+   "street": "Broadway",
+   "from_street": "5th St",
+   "to_street": "Ocean Ave",
+   "near_street": null,
+   "direction": null,
+   "speed_limit_mph": null,
+   "status": "Citations live",
+   "status_as_of": "2026-12-17",
+   "warning_from": "2025-07-01",
+   "citing_from": "2025-09-01",
+   "dates_by_direction": null,
+   "date_note": null,
+   "source_tier": "official",
+   "source_url": "https://www.bigbluebus.com/Rider-Info/Auomated-Bus-Lane---Bus-Stop-Enforcement.aspx",
+   "reported_source_url": null,
+   "last_checked": "2026-11-11",
+   "latitude": null,
+   "longitude": null
+  },
+  {
+   "location_ids": [
+    "bbb-1"
+   ],
+   "city": "Santa Monica",
+   "camera_type": "Bus-lane camera",
+   "street": "Lincoln Blvd",
+   "from_street": "Ozone Ave",
+   "to_street": "Grant St",
+   "near_street": null,
+   "direction": null,
+   "speed_limit_mph": null,
+   "status": "Citations live",
+   "status_as_of": "2026-12-17",
+   "warning_from": "2025-07-01",
+   "citing_from": "2025-09-01",
+   "dates_by_direction": null,
+   "date_note": null,
+   "source_tier": "official",
+   "source_url": "https://www.bigbluebus.com/Rider-Info/Auomated-Bus-Lane---Bus-Stop-Enforcement.aspx",
+   "reported_source_url": null,
+   "last_checked": "2026-11-11",
+   "latitude": null,
+   "longitude": null
+  },
+  {
+   "location_ids": [
+    "bbb-2"
+   ],
+   "city": "Santa Monica",
+   "camera_type": "Bus-lane camera",
+   "street": "Lincoln Blvd",
+   "from_street": "Pico Blvd",
+   "to_street": "Dewey St",
+   "near_street": null,
+   "direction": null,
+   "speed_limit_mph": null,
+   "status": "Citations live",
+   "status_as_of": "2026-12-17",
+   "warning_from": "2025-07-01",
+   "citing_from": "2025-09-01",
+   "dates_by_direction": null,
+   "date_note": null,
+   "source_tier": "official",
+   "source_url": "https://www.bigbluebus.com/Rider-Info/Auomated-Bus-Lane---Bus-Stop-Enforcement.aspx",
+   "reported_source_url": null,
+   "last_checked": "2026-11-11",
+   "latitude": null,
+   "longitude": null
+  },
+  {
+   "location_ids": [
+    "bbb-4"
+   ],
+   "city": "Santa Monica",
+   "camera_type": "Bus-lane camera",
+   "street": "Santa Monica Blvd",
+   "from_street": "Ocean Ave",
+   "to_street": "5th St",
+   "near_street": null,
+   "direction": null,
+   "speed_limit_mph": null,
+   "status": "Citations live",
+   "status_as_of": "2026-12-17",
+   "warning_from": "2025-07-01",
+   "citing_from": "2025-09-01",
+   "dates_by_direction": null,
+   "date_note": null,
+   "source_tier": "official",
+   "source_url": "https://www.bigbluebus.com/Rider-Info/Auomated-Bus-Lane---Bus-Stop-Enforcement.aspx",
+   "reported_source_url": null,
+   "last_checked": "2026-11-11",
+   "latitude": null,
+   "longitude": null
+  }
+ ]
+}
