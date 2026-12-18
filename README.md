@@ -1,8 +1,8 @@
 # California traffic camera locations
 
-Traffic-enforcement camera locations in California cities (speed, red-light, stop-sign, and bus-lane cameras), compiled by [Limit Keeper](https://limitkeeper.com/?ct=github) from city and agency sources. One row per location, with its status, the dates the city has published and the source. Data as of 2026-12-17.
+Traffic-enforcement camera locations in California cities (speed, red-light, stop-sign, and bus-lane cameras), compiled by [Limit Keeper](https://limitkeeper.com/?ct=github) from city and agency sources. One row per location, with its status, the dates the city has published and the source. Data as of 2026-12-18.
 
-| City | Locations | Status on 2026-12-17 | Page |
+| City | Locations | Status on 2026-12-18 | Page |
 |---|---|---|---|
 | Los Angeles | 140 | Citations live: 15, Warnings live: 64, Under construction: 61 | https://limitkeeper.com/los-angeles/ |
 | San Jose | 33 | Not yet confirmed: 33 | https://limitkeeper.com/san-jose/ |
@@ -25,7 +25,7 @@ Not in this dataset yet: San Francisco, Glendale, West Hollywood, Montebello, Co
 
 ## How to cite
 
-Limit Keeper. *California traffic camera locations*, data as of 2026-12-17. https://github.com/limitkeeper/california-speed-cameras. Licensed CC BY 4.0.
+Limit Keeper. *California traffic camera locations*, data as of 2026-12-18. https://github.com/limitkeeper/california-speed-cameras. Licensed CC BY 4.0.
 
 ## Licence
 
